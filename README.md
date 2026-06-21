@@ -147,23 +147,11 @@ From the repo root:
 ```powershell
 cd backend
 npm.cmd install
-```
-
-Create/update `backend/.env`:
-
-```env
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/quizmaster
-JWT_SECRET=replace_this_with_a_strong_secret
-```
-
 Run the API:
 
 ```powershell
 npm.cmd start
-```
-
-The API should respond at `http://localhost:5000/`.
+``
 
 ### 2) Seed Demo Data (Optional)
 
@@ -194,9 +182,6 @@ flutter run
 
 ## Frontend ↔ Backend Connection Notes
 
-The base API URL is defined in `frontend/lib/services/api_service.dart`:
-
-- Android emulator: `http://10.0.2.2:5000/api`
 - Real Android phone: use your computer LAN IP, for example `http://192.168.1.20:5000/api`
 
 If you run the backend on a different machine or port, update `baseUrl` accordingly.
